@@ -1,0 +1,15 @@
+{% extends 'base.html' %}
+
+{% block content %}
+{% load crispy_forms_tags %}
+
+
+<form method='POST' style=" width:50%; margin:0 auto;margin-top:5%" enctype="multipart/form-data">
+{% csrf_token %}
+<h2>Album App</h2>
+
+      {{form | crispy }}
+      <button class="btn btn-primary"> submit    </button>
+</form>
+
+{% endblock %}
